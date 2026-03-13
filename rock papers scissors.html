@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>rockpaperscissor</title>
+</head>
+<body>
+    
+    <script>
+
+    const myArr = ["Rock","Paper","Scissors"]
+    let computer = Math.floor(Math.random() * 3)
+    let player = Math.floor(Math.random() * 3)
+    let message = "Player: " + myArr[player] + " vs Computer:   `" + myArr[computer] + " "
+    if (player === computer){
+        message += "it's a tie"
+    } else if (player > computer){
+        if (computer == 0 && player == 2){
+            message += "Computer Wins";
+        } else {
+            message += "player wins"
+        }
+    } else {
+        if (computer == 2 && player == 0){
+            message += "player wins"
+        } else {
+            message += "computer wins"
+        }
+
+    }console.log(message)
+
+      
+    </script>
+
+</body>
+</html>
